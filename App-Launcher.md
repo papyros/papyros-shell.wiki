@@ -10,6 +10,12 @@
 
 * As a user, I would like a pinned list of apps, so I can instantly access my favorite apps
 
+* As a user, I want the launcher to adapt nicely to different screen sizes, so I know how to use Quantum OS on different devices
+
+### Other Ideas
+
+* If the launcher is fullscreen, include a list of widgets in a sidebar when showing the launcher
+
 ### Implementation Details
 
 * [Desktop file spec](http://standards.freedesktop.org/desktop-entry-spec/desktop-entry-spec-latest.html)
