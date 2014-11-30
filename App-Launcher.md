@@ -18,6 +18,8 @@
 
 * GNOME style (full screen, overview screen with window spread and apps screen with icon grid)
 
+* Combination AlfredApp/Spotlight & one of the above (ideal for productivity, modular and integrates well with widgets/plugins)
+
 * Something else???
 
 ### Other Ideas
