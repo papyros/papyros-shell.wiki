@@ -12,6 +12,14 @@
 
 * As a user, I want the launcher to adapt nicely to different screen sizes, so I know how to use Quantum OS on different devices
 
+### Layout Ideas
+
+* Elementary OS/Chrome OS style (popup menu with icons)
+
+* GNOME style (full screen, overview screen with window spread and apps screen with icon grid)
+
+* Something else???
+
 ### Other Ideas
 
 * If the launcher is fullscreen, include a list of widgets in a sidebar when showing the launcher
