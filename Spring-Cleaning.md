@@ -5,6 +5,8 @@
  - [ ] Fix binding loops
  - [ ] Clean up broken references
  - [ ] Improve the window manager
+ - [ ] Make sure launching apps work from inside the shell
+ - [ ] Fix any crashes or freezes
 
 ### Restructure repository
 
