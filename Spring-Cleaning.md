@@ -1,3 +1,11 @@
+### TODO List
+
+ - [ ] Port to CMake
+ - [ ] Clean up the project structure
+ - [ ] Fix binding loops
+ - [ ] Clean up broken references
+ - [ ] Improve the window manager
+
 ### Restructure repository
 
 	data/
