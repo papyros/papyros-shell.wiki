@@ -1,3 +1,3 @@
-Welcome to the Quantum OS desktop shell wiki!
+Welcome to the PapyrOS desktop shell wiki!
 
 We will be tracking feature specifications here.
