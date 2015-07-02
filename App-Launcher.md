@@ -10,7 +10,7 @@
 
 * As a user, I would like a pinned list of apps, so I can instantly access my favorite apps
 
-* As a user, I want the launcher to adapt nicely to different screen sizes, so I know how to use Quantum OS on different devices
+* As a user, I want the launcher to adapt nicely to different screen sizes, so I know how to use Papyros on different devices
 
 ### Layout Ideas
 
