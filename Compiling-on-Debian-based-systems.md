@@ -3,12 +3,12 @@
 At the time of writing this December 27 2015 My host machine is debian testing.  I am sure that most Ubuntu system and Mint systems would work as long as there is >= 5.5
 
 This wiki will be in steps 
-
-1 Installing the dependency's 
-2 compiling the dependency's that are not available in Debians testing repository's. 
-3 Compiling and running paproys-shell and greenisland 
-4 installing and running
-5 Automated script for installing
+ 
+1.  Installing the dependency's 
+2.  compiling the dependency's that are not available in Debians testing repository's. 
+3.  Compiling and running paproys-shell and greenisland 
+4.  installing and running
+5.  Automated script for installing
 
 ## Setting up a build env 
 
