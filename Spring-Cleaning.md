@@ -3,7 +3,7 @@ Please feel free to edit this wiki page with additional TODO items or ideas.
 
  - [X] Port to CMake
  - [ ] Clean up the project structure
-   - [ ] Rename any occurrences of Quantum OS to Papyros (PR #183)
+   - [X] Rename any occurrences of Quantum OS to Papyros (PR #183)
    - [ ] Clean up broken references
  - [ ] Fix binding loops
  - [ ] Improve the window manager
