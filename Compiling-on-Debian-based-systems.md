@@ -121,7 +121,7 @@ git clone -b develop https://github.com/papyros/qml-material
 
 ````
 
-#### git'ing' paptros-shell 
+#### git'ing' papyros-shell 
 
 ````bash
 cd ~/Papyros
