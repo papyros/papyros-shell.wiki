@@ -61,7 +61,7 @@ sudo apt-get -y install libkf5declarative-dev libkf5networkmanagerqt-dev modemma
 #### Install All in one shot
 
 ````apt
-sudo apt-get -y install libwayland-cursor0 libwayland-client0 libwayland-dev libwayland-server0 qtwayland5 libqt5waylandclient5 libwayland-egl1-mesa ibus-wayland weston xwayland systemd-cron libdrm2 libdrm-dev libgbm1 libgbm-dev libpam0g-dev libsystemd-dev libsystemd0 cmake extra-cmake-modules build-essential libdbusmenu-qt5-dev libdbusmenu-qt-dev clang-3.7 libclang1-3.7 libinput-dev qt5-default qtcreator libegl1-mesa-drivers libegl1-mesa-dev libxcomposite1 libxcomposite-dev libxcb-cursor-dev udev xserver-xorg-input-libinput-dev libxkbcommon-dev libxkbcommon-x11-dev libkf5declarative-dev libkf5networkmanagerqt-dev modemmanager-qt-dev libkf5modemmanagerqt6 libkf5config-dev
+sudo apt-get -y install libwayland-cursor0 libwayland-client0 libwayland-dev libwayland-server0 qtwayland5 libqt5waylandclient5 libwayland-egl1-mesa ibus-wayland weston xwayland systemd-cron libdrm2 libdrm-dev libgbm1 libgbm-dev libpam0g-dev libsystemd-dev libsystemd0 cmake extra-cmake-modules build-essential libdbusmenu-qt5-dev libdbusmenu-qt-dev clang-3.7 libclang1-3.7 libinput-dev qt5-default qtcreator libegl1-mesa-drivers libegl1-mesa-dev libxcomposite1 libxcomposite-dev libxcb-cursor-dev udev xserver-xorg-input-libinput-dev libxkbcommon-dev libxkbcommon-x11-dev libkf5declarative-dev libkf5networkmanagerqt-dev modemmanager-qt-dev libkf5modemmanagerqt6 libkf5config-dev qtbase5-private-dev qtbase5-dev
 ````
 
 
@@ -238,4 +238,3 @@ At this point you should be able to reboot and select Papyros (wayland) from you
 
 
 #### Coming Soon (needs testing)
-
