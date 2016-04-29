@@ -1,16 +1,16 @@
 ## Summary 
 
-At the time of writing this December 27 2015 My host machine is debian testing.  I am sure that most Ubuntu system and Mint systems would work as long as there is >= 5.5
+At the time of writing this, December 27 2015, my host machine is Debian Testing.  I am sure that most Ubuntu and Mint systems would work as long as they are >= 5.5
 
 This wiki will be in steps 
  
-1.  Installing the dependency's 
-2.  compiling the dependency's that are not available in Debians testing repository's. 
+1.  Installing the dependencies 
+2.  compiling the dependencies that are not available in Debian's testing repositories. 
 3.  Compiling and running papyros-shell and greenisland 
 4.  installing and running
 5.  Automated script for installing
 
-## Setting up a build env 
+## Setting up a build environment 
 
 
 ````bash 
@@ -18,9 +18,9 @@ mkdir -p ~/Papyros
 cd ~/Papyros
 ````
 
-## Dependency's
+## Dependencies
 
-Most dependency's for this project are in debians testing repo's Here is a list of all the build dependency's
+Most dependencyies for this project are in Debian's testing repos. Here is a list of all the build dependencies
 #### If I forgot any please feel free to alter this wiki 
 
 #### wayland 
@@ -65,7 +65,7 @@ sudo apt-get -y install libwayland-cursor0 libwayland-client0 libwayland-dev lib
 ````
 
 
-## Building Pre-Dependency's 
+## Building Pre-Dependenciers 
 
 Because qtwayland package does not contain the QtCompositor you have to build and install this.  It is important that you get the correct branch from Qt. Here is how you check 
 
