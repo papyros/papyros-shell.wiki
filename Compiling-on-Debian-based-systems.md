@@ -152,11 +152,12 @@ If this is not the case I suggest going back and reading this again or use the a
 #### Building and installing QtWayland
 
 
+**NOTE** 
 As of qt5.7 I had to do some extra leg work to get qtwayland to compile. 
 
 what I had to do was link in libicu* to the wayland scanner before build. 
 
-<Qt Source Path>/qtwayland/src/qtwaylandscanner/qtwaylandscanner.pro
+**Qt Source Path**/qtwayland/src/qtwaylandscanner/qtwaylandscanner.pro
 
 Example:  
 
@@ -168,8 +169,8 @@ LIBS += $$[QT_INSTALL_LIBS]/libicudata.so.56
 
 After that I had to add the the build include path into the wayland compositor and drm-egl-server
 
-<Qt Source Path>/qtwayland/src/compositor/compositor.pro
-<Qt Source Path>/qtwayland/src/plugins/hardwareintegration/compositor/drm-egl-server/drm-egl-server/pro
+**Qt Source Path**/qtwayland/src/compositor/compositor.pro
+**Qt Source Path**/qtwayland/src/plugins/hardwareintegration/compositor/drm-egl-server/drm-egl-server/pro
 
 Example: 
 ````qmake
