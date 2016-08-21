@@ -175,7 +175,7 @@ After that I had to add the the build include path into the wayland compositor a
 
 Example: 
 ````qmake
-INCLUDEPATH +=  /Qt/5.7/Src/qtwayland/build/include/QtWaylandCompositor/5.7.0/
+INCLUDEPATH +=  $$OUT_PWD/include/QtWaylandCompositor/5.7.0/
 ````
 
 ````bash 
