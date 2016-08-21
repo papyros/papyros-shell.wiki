@@ -170,6 +170,7 @@ LIBS += $$[QT_INSTALL_LIBS]/libicudata.so.56
 After that I had to add the the build include path into the wayland compositor and drm-egl-server
 
 **Qt Source Path**/qtwayland/src/compositor/compositor.pro
+
 **Qt Source Path**/qtwayland/src/plugins/hardwareintegration/compositor/drm-egl-server/drm-egl-server/pro
 
 Example: 
